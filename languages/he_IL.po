@@ -90,7 +90,7 @@ msgstr "פורסם ב"
 
 #: content/post-categories.php:24
 msgid "View all posts in %s"
-msgstr "הצג את כל הכתבות ב s%"
+msgstr "הצג את כל הכתבות ב %s"
 
 #: content/post-nav-attachment.php:3
 msgid "Previous Image"
